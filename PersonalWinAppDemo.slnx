@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PersonalWinApp.UiTests/PersonalWinApp.UiTests.csproj" />
+  <Project Path="PersonalWinApp/PersonalWinApp.csproj" />
+</Solution>
