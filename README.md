@@ -1,27 +1,27 @@
 # PersonalWinAppDemo
 
-C# WinForms application with FlaUI UI automation tests.
+C# WinForms アプリケーションと、FlaUI を使った UI 自動テストのサンプルです。
 
-## Projects
+## プロジェクト構成
 
-- `PersonalWinApp`: Windows Forms desktop application.
-- `PersonalWinApp.UiTests`: xUnit + FlaUI UI automation tests.
+- `PersonalWinApp`: Windows Forms のデスクトップアプリケーションです。
+- `PersonalWinApp.UiTests`: xUnit と FlaUI を使った UI 自動テストです。
 
-## Requirements
+## 必要環境
 
 - Windows
-- Visual Studio or .NET SDK
+- Visual Studio または .NET SDK
 
-## Build
+## ビルド方法
 
 ```powershell
 dotnet build PersonalWinAppDemo.slnx
 ```
 
-## Run UI Tests
+## UI テストの実行
 
 ```powershell
 dotnet test PersonalWinAppDemo.slnx
 ```
 
-The UI tests launch `PersonalWinApp.exe`, operate the screen with FlaUI, and verify the displayed greeting text.
+UI テストでは `PersonalWinApp.exe` を起動し、FlaUI で画面操作を行い、表示されるあいさつ文が正しいことを確認します。
